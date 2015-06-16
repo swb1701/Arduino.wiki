@@ -8,3 +8,7 @@
 ## ESP8266 ESP-03 Modules
 
 * [On Ebay for $3.29 each](http://www.ebay.com/itm/141662649729?_trksid=p2060353.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT)
+
+## Xtensa LX106 MOD-WIFI-ESP8266-DEV
+
+* [On Amazon (Prime) for $20](http://www.amazon.com/ESP8266-EVB-ESP8266-internet-complete-MOD-WIFI-ESP8266-DEV/dp/B00SRRS5NM/ref=sr_1_1?ie=UTF8&qid=1434489133&sr=8-1&keywords=xtensa+lx106&pebp=1434489148435&perid=1KN5C8T63CYTA4TTX8V9)
